@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blacked Out: Sports Guessr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="startScreen" class="screen active">
+        <div class="container">
+            <h1 class="title">Blacked Out: Sports Guessr</h1>
+            <p class="subtitle">Test your knowledge of NBA and NFL teams and players!</p>
+            <div id="highScoreDisplay" class="high-score"></div>
+            <button id="playButton" class="btn btn-primary">Play</button>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="gameScreen" class="screen">
+        <div class="container">
+            <!-- Header -->
+            <div class="header">
+                <div class="score">Score: <span id="currentScore">0</span></div>
+                <div class="high-score-game">High Score: <span id="highScoreGame">0</span></div>
+                <div class="guess-count">Guesses Left: <span id="guessesLeft">5</span></div>
+            </div>
+
+            <!-- Main Game Card -->
+            <div class="game-card">
+                <!-- Logo Display (Corner) -->
+                <div class="logo-corner">
+                    <img id="logoDisplay" class="logo-blacked-out" src="" alt="" style="display: none;">
+                </div>
+
+                <div class="category-display">
+                    <h2 id="categoryText">Category: <span id="categoryName"></span></h2>
+                </div>
+
+                <div class="blacked-out-display">
+                    <div id="blackedOutText">████████</div>
+                </div>
+
+                <!-- Hints Section -->
+                <div class="hints-section">
+                    <h3>Hints:</h3>
+                    <div id="hintsContainer" class="hints-list"></div>
+                </div>
+
+                <!-- Input Section -->
+                <div class="input-section">
+                    <input 
+                        type="text" 
+                        id="guessInput" 
+                        placeholder="Enter your guess..." 
+                        autocomplete="off"
+                    >
+                    <button id="submitGuess" class="btn btn-submit">Submit Guess</button>
+                </div>
+
+                <!-- Feedback Section -->
+                <div id="feedbackSection" class="feedback"></div>
+
+                <!-- Next Round Button (hidden initially) -->
+                <button id="nextRoundButton" class="btn btn-next" style="display: none;">Next Round</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
