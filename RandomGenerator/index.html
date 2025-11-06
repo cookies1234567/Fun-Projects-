@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Random Generator</h1>
+        <div class="generator-grid">
+            <div class="card" id="colorCard">
+                <h2>Random Color</h2>
+                <div class="color-display" id="colorDisplay"></div>
+                <p class="color-code" id="colorCode">#000000</p>
+                <button onclick="generateColor()">Generate</button>
+            </div>
+
+            <div class="card" id="numberCard">
+                <h2>Random Number</h2>
+                <div class="number-display" id="numberDisplay">0</div>
+                <div class="range-controls">
+                    <input type="number" id="minNum" value="1" placeholder="Min">
+                    <span>to</span>
+                    <input type="number" id="maxNum" value="100" placeholder="Max">
+                </div>
+                <button onclick="generateNumber()">Generate</button>
+            </div>
+
+            <div class="card" id="quoteCard">
+                <h2>Random Quote</h2>
+                <p class="quote-text" id="quoteText">Click to generate a random quote!</p>
+                <p class="quote-author" id="quoteAuthor"></p>
+                <button onclick="generateQuote()">Generate</button>
+            </div>
+
+            <div class="card" id="wordCard">
+                <h2>Random Word</h2>
+                <div class="word-display" id="wordDisplay">?</div>
+                <button onclick="generateWord()">Generate</button>
+            </div>
+        </div>
+
+        <button class="generate-all-btn" onclick="generateAll()">Generate All Randomly!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
